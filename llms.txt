@@ -1,0 +1,35 @@
+# Muskan Goyal — AI Product Manager
+
+> Muskan Goyal is an AI Product Manager based in Mumbai, India. An engineer-turned-product-manager, she combines AI/ML and software engineering with an MBA from IIM Indore, and works across the full product lifecycle: strategy, cost-benefit analysis, building, deployment, and go-to-market. This is her official personal portfolio.
+
+## About
+- Name: Muskan Goyal
+- Title: AI Product Manager at Jio Financial Services (since June 2025)
+- Location: Mumbai, Maharashtra, India
+- Education: MBA, Indian Institute of Management Indore (2025); B.Tech in Information Technology, Dwarkadas J. Sanghvi College of Engineering (2023, CGPA 9.01/10)
+- Focus: AI Product Management, Product Strategy, Machine Learning, Data Analytics, NLP, Generative AI, Go-to-Market
+
+## Experience (selected)
+- Product Manager, Jio Financial Services (2025-present): owns the monthly release across 6+ teams; shipped product pages, an AI-powered support chatbot, and a developer documentation portal.
+- Associate Summer Intern, Morgan Stanley (2024): automated risk reporting in Python, cutting manual effort by ~91%.
+- Research Assistant, IIT Bombay (2022-2023): cancer-nuclei segmentation using U-Net + Hover-Net (~95% accuracy).
+- Earlier roles at L&T Infotech, IIFT Delhi, CACR, L&T Electrical & Automation, and Winsoft Technology.
+
+## Projects (selected)
+- Strategic Corporate Strategy Marketplace Simulation (MBA): 8-quarter business simulation; grew EPS by 210%.
+- Multilingual Transformation of Native Indian Languages: transformer model across 10+ Indian languages.
+- User Review Analysis: NLP + BiLSTM on Amazon reviews.
+
+## Research
+- 4 peer-reviewed papers in AI, NLP, and data, published in IEEE Xplore and other Scopus-indexed journals.
+
+## Links
+- Portfolio (home): https://muskan-goyal.netlify.app/
+- Experience: https://muskan-goyal.netlify.app/experience.html
+- Projects: https://muskan-goyal.netlify.app/projects.html
+- LinkedIn: https://www.linkedin.com/in/muskan-goyal-981b71207
+- GitHub: https://github.com/muskan132
+- Kaggle: https://www.kaggle.com/muskangoyal132
+
+## Contact
+Via the contact form on the portfolio, or email muskangoyal4000@gmail.com.
